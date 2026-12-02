@@ -1,3 +1,4 @@
+
 function About() {
   return (
     <section className="about-section" id="about">
@@ -34,13 +35,13 @@ function About() {
         <div className="about-stats">
 
           <div className="stat-card">
-            <h3>3+</h3>
+            <h3>5+</h3>
             <p>Projects Built</p>
           </div>
 
           <div className="stat-card">
             <h3>BCA</h3>
-            <p>Undergraduate</p>
+            <p> Batch 2024-2027</p>
           </div>
 
           <div className="stat-card">

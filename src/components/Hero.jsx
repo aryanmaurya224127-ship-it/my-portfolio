@@ -1,11 +1,12 @@
+
 import {
   FaGithub,
   FaLinkedin,
-  FaArrowDown,
-  FaCode
+  FaArrowDown
 } from 'react-icons/fa'
 
 import { motion } from 'framer-motion'
+import '../style/Hero.css'
 
 function Hero() {
   return (
@@ -33,10 +34,13 @@ function Hero() {
           I'm a <span>Developer</span>
         </h2>
 
+        <div className="hero-education">
+          <span className="education-dot"></span>
+          BCA <span className="education-divider">|</span> Batch 2024–2027
+        </div>
+
         <p className="hero-description">
-          I build modern, responsive and user-friendly web
-          experiences. Currently pursuing BCA and exploring
-          the world of software development.
+          I am a passionate developer focused on building modern, responsive and user-friendly web applications. Currently pursuing BCA, I enjoy exploring new technologies and developing practical solutions through code.
         </p>
 
         <div className="hero-buttons">
@@ -50,6 +54,7 @@ function Hero() {
         </div>
 
         <div className="hero-socials">
+
           <a
             href="https://github.com/aryanmaurya224127-ship-it"
             target="_blank"
@@ -67,6 +72,7 @@ function Hero() {
           >
             <FaLinkedin />
           </a>
+
         </div>
 
       </motion.div>
@@ -80,48 +86,14 @@ function Hero() {
 
         <div className="hero-glow"></div>
 
-        <div className="hero-card">
+        <div className="hero-image-container">
 
-          <div className="card-top">
-            <span className="card-dot red"></span>
-            <span className="card-dot yellow"></span>
-            <span className="card-dot green"></span>
-          </div>
+          <img
+            src="/images/I'am.jpeg"
+            alt="Aryan Maurya"
+            className="hero-profile-image"
+          />
 
-          <div className="code-content">
-            <span className="code-purple">const</span> developer = {'{'}
-            <br />
-            &nbsp;&nbsp;name: <span className="code-green">'Aryan'</span>,
-            <br />
-            &nbsp;&nbsp;role: <span className="code-green">'Developer'</span>,
-            <br />
-            &nbsp;&nbsp;skills: [
-            <br />
-            &nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">'React'</span>,
-            <br />
-            &nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">'JavaScript'</span>,
-            <br />
-            &nbsp;&nbsp;&nbsp;&nbsp;<span className="code-green">'C++'</span>
-            <br />
-            &nbsp;&nbsp;],
-            <br />
-            &nbsp;&nbsp;passion: <span className="code-green">'Coding'</span>
-            <br />
-            {'}'}
-          </div>
-
-          <div className="code-icon">
-            <FaCode />
-          </div>
-
-        </div>
-
-        <div className="floating-badge">
-          <span className="floating-icon">⚡</span>
-          <div>
-            <strong>Creative Developer</strong>
-            <small>Turning ideas into code</small>
-          </div>
         </div>
 
       </motion.div>

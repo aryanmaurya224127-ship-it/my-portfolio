@@ -1,0 +1,507 @@
+/* ===============================
+   CERTIFICATES SECTION
+================================ */
+
+.certificates-section {
+  padding: 100px 8%;
+  border-top: 1px solid #1c1c1c;
+}
+
+.certificates-description {
+  color: #a1a1aa;
+  line-height: 1.7;
+  margin-top: -25px;
+  margin-bottom: 40px;
+}
+
+
+/* ===============================
+   CERTIFICATES GRID
+================================ */
+
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* Large Desktop - 4 Cards */
+
+@media (min-width: 1400px) {
+  .certificates-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+
+/* ===============================
+   CERTIFICATE CARD
+================================ */
+
+.certificate-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  background: #151515;
+  border: 1px solid #292929;
+  border-radius: 16px;
+
+  padding: 25px;
+  overflow: hidden;
+  min-width: 0;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.certificate-card:hover {
+  border-color: #a855f7;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px #a855f715;
+}
+
+
+/* ===============================
+   CERTIFICATE IMAGE - TOP
+================================ */
+
+.certificate-image {
+  display: block;
+
+  width: 100%;
+  height: 220px;
+
+  object-fit: contain;
+
+  background: #0e0e0e;
+  border: 1px solid #292929;
+  border-radius: 10px;
+
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+
+/* ===============================
+   CERTIFICATE ICON
+================================ */
+
+.certificate-icon {
+  width: 50px;
+  min-width: 50px;
+  height: 50px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #241632;
+  color: #c084fc;
+
+  border-radius: 12px;
+  font-size: 22px;
+
+  margin-bottom: 18px;
+}
+
+
+/* ===============================
+   TITLE + BUTTON ROW
+================================ */
+
+.certificate-heading-row {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 15px;
+}
+
+
+/* ===============================
+   CERTIFICATE CONTENT
+================================ */
+
+.certificate-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.certificate-content h3 {
+  font-size: 19px;
+  line-height: 1.5;
+
+  margin-bottom: 8px;
+
+  color: #ffffff;
+}
+
+.certificate-issuer {
+  display: inline-block;
+
+  color: #c084fc;
+  font-size: 13px;
+}
+
+
+/* ===============================
+   DESCRIPTION
+================================ */
+
+.certificate-card-description {
+  color: #a1a1aa;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  margin-top: 15px;
+  margin-bottom: 0;
+}
+
+
+/* ===============================
+   VIEW CERTIFICATE BUTTON
+================================ */
+
+.certificate-view-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+  flex-shrink: 0;
+
+  padding: 9px 12px;
+
+  background: #241632;
+  color: #c084fc;
+
+  border: 1px solid #a855f7;
+  border-radius: 8px;
+
+  font-size: 12px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.certificate-view-btn:hover {
+  background: #a855f7;
+  color: #ffffff;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 20px #a855f725;
+}
+
+
+/* ===============================
+   TABLET - 2 COLUMNS
+================================ */
+
+@media (max-width: 900px) {
+  .certificates-section {
+    padding: 80px 6%;
+  }
+
+  .certificates-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .certificate-image {
+    height: 200px;
+  }
+}
+
+
+/* ===============================
+   MOBILE - 1 COLUMN
+================================ */
+
+@media (max-width: 600px) {
+  .certificates-section {
+    padding: 70px 5%;
+  }
+
+  .certificates-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .certificates-description {
+    font-size: 14px;
+
+    margin-top: -20px;
+    margin-bottom: 30px;
+  }
+
+  .certificate-card {
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .certificate-card:hover {
+    transform: translateY(-3px);
+  }
+
+  /* Image */
+
+  .certificate-image {
+    height: 200px;
+    margin-bottom: 15px;
+  }
+
+  /* Icon */
+
+  .certificate-icon {
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+
+    font-size: 19px;
+    margin-bottom: 15px;
+  }
+
+  /* Heading Row */
+
+  .certificate-heading-row {
+    gap: 10px;
+  }
+
+  .certificate-content h3 {
+    font-size: 17px;
+  }
+
+  .certificate-issuer {
+    font-size: 12px;
+  }
+
+  /* Description */
+
+  .certificate-card-description {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  /* Button */
+
+  .certificate-view-btn {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
+
+
+/* ===============================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 380px) {
+  .certificates-section {
+    padding: 60px 4%;
+  }
+
+  .certificate-card {
+    padding: 15px;
+  }
+
+  .certificate-image {
+    height: 180px;
+  }
+
+  .certificate-content h3 {
+    font-size: 16px;
+  }
+
+  .certificate-view-btn {
+    gap: 5px;
+    padding: 7px 8px;
+    font-size: 10px;
+  }
+}
+
+
+/* ===============================
+   FULLSCREEN PREVIEW
+================================ */
+
+.certificate-modal {
+  position: fixed;
+  inset: 0;
+
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(10px);
+
+  animation: certificateFadeIn 0.25s ease;
+}
+
+
+/* ===============================
+   MODAL CONTENT
+================================ */
+
+.certificate-modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  text-align: center;
+}
+
+.certificate-modal-image {
+  display: block;
+
+  max-width: 90vw;
+  max-height: 75vh;
+
+  width: auto;
+  height: auto;
+
+  object-fit: contain;
+
+  border-radius: 12px;
+  border: 1px solid #333;
+
+  box-shadow: 0 0 40px #a855f720;
+}
+
+.certificate-modal-content h3 {
+  color: #ffffff;
+
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.certificate-modal-content span {
+  color: #c084fc;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+
+/* ===============================
+   CLOSE BUTTON
+================================ */
+
+.certificate-modal-close {
+  position: absolute;
+
+  top: 25px;
+  right: 30px;
+
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #1a1a1a;
+  color: #ffffff;
+
+  border: 1px solid #333;
+  border-radius: 50%;
+
+  font-size: 20px;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.certificate-modal-close:hover {
+  background: #a855f7;
+  border-color: #a855f7;
+
+  transform: rotate(90deg);
+}
+
+
+/* ===============================
+   MODAL ANIMATION
+================================ */
+
+@keyframes certificateFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* ===============================
+   MODAL RESPONSIVE
+================================ */
+
+@media (max-width: 600px) {
+  .certificate-modal {
+    padding: 15px;
+  }
+
+  .certificate-modal-image {
+    max-width: 95vw;
+    max-height: 65vh;
+
+    border-radius: 8px;
+  }
+
+  .certificate-modal-content h3 {
+    font-size: 17px;
+  }
+
+  .certificate-modal-content span {
+    font-size: 12px;
+  }
+
+  .certificate-modal-close {
+    top: 15px;
+    right: 15px;
+
+    width: 40px;
+    height: 40px;
+
+    font-size: 18px;
+  }
+}
+
+
+/* ===============================
+   REDUCED MOTION
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .certificate-modal,
+  .certificate-card,
+  .certificate-view-btn,
+  .certificate-modal-close {
+    animation: none;
+    transition: none;
+  }
+}
+/* Large Laptop / Desktop */
+@media (min-width: 1400px) {
+  .certificates-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

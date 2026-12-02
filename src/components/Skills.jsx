@@ -1,24 +1,51 @@
 import {
-  FaHtml5,
-  FaCss3Alt,
   FaJs,
   FaReact,
+  FaJava,
+  FaCode,
   FaPython,
-  FaCode
+   FaChartBar
 } from 'react-icons/fa'
 
-import { SiCplusplus } from 'react-icons/si'
+import {
+  SiHtml5,
+  SiCss,
+  SiCplusplus,
+  SiNodedotjs,
+  SiExpress,
+  SiMysql,
+  SiMongodb,
+  SiNumpy,
+  SiPandas
+} from 'react-icons/si'
 
 function Skills() {
-  const skills = [
-    { name: 'HTML5', icon: <FaHtml5 />, level: 'Frontend' },
-    { name: 'CSS3', icon: <FaCss3Alt />, level: 'Frontend' },
-    { name: 'JavaScript', icon: <FaJs />, level: 'Frontend' },
-    { name: 'React.js', icon: <FaReact />, level: 'Frontend' },
-    { name: 'C', icon: <FaCode />, level: 'Programming' },
-    { name: 'C++', icon: <SiCplusplus />, level: 'Programming' },
-    { name: 'Python', icon: <FaPython />, level: 'Programming' },
-  ]
+const skills = [
+  // Frontend
+  { name: 'HTML', icon: <SiHtml5 />, level: 'Frontend' },
+  { name: 'CSS', icon: <SiCss/>, level: 'Frontend' },
+  { name: 'JavaScript', icon: <FaJs />, level: 'Frontend' },
+  { name: 'React.js', icon: <FaReact />, level: 'Frontend' },
+
+  // Backend
+  { name: 'Node.js', icon: <SiNodedotjs />, level: 'Backend' },
+  { name: 'Express.js', icon: <SiExpress />, level: 'Backend' },
+
+  // Programming
+  { name: 'C', icon: <FaCode />, level: 'Programming' },
+  { name: 'C++', icon: <SiCplusplus />, level: 'Programming' },
+  { name: 'Java', icon: <FaJava />, level: 'Programming' },
+  { name: 'Python', icon: <FaPython />, level: 'Programming' },
+
+  // Data Analysis
+  { name: 'NumPy', icon: <SiNumpy />, level: 'Data Analysis' },
+  { name: 'Pandas', icon: <SiPandas />, level: 'Data Analysis' },
+  { name: 'Matplotlib', icon: < FaChartBar />, level: 'Data Visualization' },
+
+  // Database
+  { name: 'MySQL', icon: <SiMysql />, level: 'Database' },
+  { name: 'MongoDB', icon: <SiMongodb />, level: 'Database' },
+]
 
   return (
     <section className="skills-section" id="skills">

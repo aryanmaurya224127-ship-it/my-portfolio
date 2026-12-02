@@ -26,18 +26,18 @@ function Contact() {
           </p>
 
           <a
-            href="mailto:aryanmaurya224127@gmail.com"
+            href="mailto:aryanmaurya6019@gmail.com"
             className="contact-email"
           >
             <FaEnvelope />
-            aryanmaurya224127@gmail.com
+            aryanmaurya6019@gmail.com
           </a>
         </div>
 
         <div className="contact-links">
 
           <a
-            href="mailto:aryanmaurya224127@gmail.com"
+            href="mailto:aryanmaurya6019@gmail.com"
             className="contact-link-card"
           >
             <FaEnvelope />
